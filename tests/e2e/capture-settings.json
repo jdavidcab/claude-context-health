@@ -1,0 +1,10 @@
+{
+  "statusLine": {"type": "command", "command": "/opt/homebrew/bin/python3 $CHM_E2E/logger.py statusline"},
+  "hooks": {
+    "SessionStart": [{"hooks": [{"type": "command", "command": "/opt/homebrew/bin/python3 $CHM_E2E/logger.py SessionStart"}]}],
+    "SessionEnd":   [{"hooks": [{"type": "command", "command": "/opt/homebrew/bin/python3 $CHM_E2E/logger.py SessionEnd"}]}],
+    "PreCompact":   [{"hooks": [{"type": "command", "command": "/opt/homebrew/bin/python3 $CHM_E2E/logger.py PreCompact"}]}],
+    "PostCompact":  [{"hooks": [{"type": "command", "command": "/opt/homebrew/bin/python3 $CHM_E2E/logger.py PostCompact"}]}],
+    "Stop":         [{"hooks": [{"type": "command", "command": "/opt/homebrew/bin/python3 $CHM_E2E/logger.py Stop"}]}]
+  }
+}

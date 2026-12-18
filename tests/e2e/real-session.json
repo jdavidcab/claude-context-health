@@ -1,0 +1,8 @@
+{"args": ["/bin/sh","-c","exec claude --model haiku --strict-mcp-config --debug-file $CHM_E2E_WORK/debug1.log"], "cwd": "$CHM_E2E_WORK/work", "steps": [
+ ["sleep", 7], ["key", "\u001b[B"], ["sleep", 1], ["key", "\r"], ["sleep", 12],
+ ["type", "Reply with only the word OK."], ["sleep", 25],
+ ["type", "/context-health"], ["sleep", 45],
+ ["type", "/compact"], ["sleep", 45],
+ ["type", "Reply with only the word OK."], ["sleep", 25],
+ ["type", "/exit"], ["sleep", 8]
+]}

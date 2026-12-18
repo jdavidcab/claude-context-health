@@ -1,0 +1,7 @@
+# runtime data: per-session state, settings backups, install manifest, local overrides
+state/
+backups/
+install-manifest.json
+config.json
+__pycache__/
+*.pyc
